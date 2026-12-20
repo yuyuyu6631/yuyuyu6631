@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 270" width="900" height="270" role="img" aria-label="Qin Yu - Test Development, AI Evaluation and AOI Systems">
+  <defs>
+    <linearGradient id="bgLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF8F4"/>
+      <stop offset="55%" stop-color="#F6F3ED"/>
+      <stop offset="100%" stop-color="#EFECE4"/>
+    </linearGradient>
+    <radialGradient id="glowLight" cx="76%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#0D6E6E" stop-opacity="0.11"/>
+      <stop offset="55%" stop-color="#B45309" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#FAF8F4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="waferLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E7E5DF"/>
+    </linearGradient>
+    <linearGradient id="amberLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B45309"/>
+      <stop offset="65%" stop-color="#0D6E6E"/>
+      <stop offset="100%" stop-color="#0D6E6E" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="waferClipL">
+      <circle cx="0" cy="0" r="76"/>
+    </clipPath>
+    <pattern id="dieGridL" width="16" height="16" patternUnits="userSpaceOnUse" x="-80" y="-80">
+      <rect x="0.8" y="0.8" width="14.4" height="14.4" rx="1.2" fill="none" stroke="#0D6E6E" stroke-opacity="0.18" stroke-width="0.7"/>
+    </pattern>
+    <style>
+      @keyframes spinSlow {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes spinRev {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
+      }
+      .ring-cw { transform-origin: 0px 0px; animation: spinSlow 48s linear infinite; }
+      .ring-ccw { transform-origin: 0px 0px; animation: spinRev 64s linear infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .ring-cw, .ring-ccw { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="1" y="1" width="898" height="268" rx="14" fill="url(#bgLight)" stroke="#1C1917" stroke-opacity="0.11" stroke-width="1"/>
+  <rect x="1" y="1" width="898" height="268" rx="14" fill="url(#glowLight)"/>
+  <rect x="12" y="12" width="876" height="246" rx="9" fill="none" stroke="#1C1917" stroke-opacity="0.045" stroke-width="1"/>
+
+  <!-- Precision Corner Calibration Marks -->
+  <path d="M24 38 V24 H38 M862 24 H876 V38 M24 232 V246 H38 M862 246 H876 V232" fill="none" stroke="#0D6E6E" stroke-opacity="0.45" stroke-width="1.25"/>
+  <text x="48" y="34" fill="#71717A" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="1.4">OPTICAL METROLOGY · REV 2026.12</text>
+  <text x="852" y="34" text-anchor="end" fill="#71717A" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="1.2">STATUS // ACTIVE</text>
+
+  <!-- Left Column: Typography -->
+  <g transform="translate(52, 0)">
+    <text x="0" y="76" fill="#0D6E6E" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="2">TEST DEVELOPMENT · AI EVALUATION · AOI SYSTEMS</text>
+
+    <text x="0" y="132" fill="#18181B" font-family="Georgia, 'Instrument Serif', 'Noto Serif SC', 'Noto Serif CJK SC', serif" font-size="50" font-weight="700" letter-spacing="-1.2">Qin Yu</text>
+    <text x="174" y="130" fill="#52525B" font-family="'Noto Serif SC', 'Noto Serif CJK SC', Georgia, serif" font-size="31" font-weight="600" letter-spacing="2">· 秦宇</text>
+
+    <rect x="0" y="148" width="210" height="2" rx="1" fill="url(#amberLine)"/>
+
+    <text x="0" y="178" fill="#3F3F46" font-family="'Plus Jakarta Sans', 'Noto Sans SC', 'Noto Sans CJK SC', system-ui, sans-serif" font-size="14.5" font-weight="500">Turning repetitive manual verification into reliable,</text>
+    <text x="0" y="199" fill="#52525B" font-family="'Plus Jakarta Sans', 'Noto Sans SC', 'Noto Sans CJK SC', system-ui, sans-serif" font-size="14.5">diagnosable, and reusable engineering assets.</text>
+
+    <line x1="0" y1="220" x2="430" y2="220" stroke="#1C1917" stroke-opacity="0.09" stroke-width="1"/>
+    <text x="0" y="239" fill="#71717A" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="0.4">2026 B.Eng. Software Engineering · Zhuhai, China · yuyuyu6631.github.io</text>
+  </g>
+
+  <!-- Right Column: Optical Wafer & Inspection Reticle Artwork -->
+  <g transform="translate(690, 138)">
+    <!-- Ambient halo -->
+    <circle cx="0" cy="0" r="102" fill="none" stroke="#0D6E6E" stroke-opacity="0.09" stroke-width="1"/>
+
+    <!-- Slowly rotating outer reticle ticks -->
+    <g class="ring-cw">
+      <circle cx="0" cy="0" r="95" fill="none" stroke="#0D6E6E" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="3 7"/>
+      <line x1="0" y1="-101" x2="0" y2="-91" stroke="#0D6E6E" stroke-opacity="0.65" stroke-width="1.3"/>
+      <line x1="101" y1="0" x2="91" y2="0" stroke="#0D6E6E" stroke-opacity="0.65" stroke-width="1.3"/>
+      <line x1="0" y1="101" x2="0" y2="91" stroke="#0D6E6E" stroke-opacity="0.65" stroke-width="1.3"/>
+      <line x1="-101" y1="0" x2="-91" y2="0" stroke="#0D6E6E" stroke-opacity="0.65" stroke-width="1.3"/>
+      <line x1="68" y1="-68" x2="62" y2="-62" stroke="#B45309" stroke-opacity="0.55" stroke-width="1.1"/>
+      <line x1="-68" y1="68" x2="-62" y2="62" stroke="#B45309" stroke-opacity="0.55" stroke-width="1.1"/>
+      <line x1="68" y1="68" x2="62" y2="62" stroke="#0D6E6E" stroke-opacity="0.35" stroke-width="1"/>
+      <line x1="-68" y1="-68" x2="-62" y2="-62" stroke="#0D6E6E" stroke-opacity="0.35" stroke-width="1"/>
+    </g>
+
+    <!-- Counter-rotating inner precision ring -->
+    <g class="ring-ccw">
+      <circle cx="0" cy="0" r="84" fill="none" stroke="#B45309" stroke-opacity="0.24" stroke-width="0.9" stroke-dasharray="18 14 4 14"/>
+    </g>
+
+    <!-- Wafer disk -->
+    <circle cx="0" cy="0" r="76" fill="url(#waferLight)" stroke="#1C1917" stroke-opacity="0.14" stroke-width="1.2"/>
+
+    <!-- Clipped die-grid matrix strictly inside wafer -->
+    <g clip-path="url(#waferClipL)">
+      <rect x="-80" y="-80" width="160" height="160" fill="url(#dieGridL)"/>
+      <!-- Highlighted inspected dies -->
+      <rect x="-31.2" y="-15.2" width="14.4" height="14.4" rx="1.2" fill="#0D6E6E" fill-opacity="0.16" stroke="#0D6E6E" stroke-opacity="0.55" stroke-width="0.9"/>
+      <rect x="0.8" y="-31.2" width="14.4" height="14.4" rx="1.2" fill="#0D6E6E" fill-opacity="0.22" stroke="#0D6E6E" stroke-opacity="0.65" stroke-width="0.9"/>
+      <rect x="16.8" y="0.8" width="14.4" height="14.4" rx="1.2" fill="#B45309" fill-opacity="0.18" stroke="#B45309" stroke-opacity="0.7" stroke-width="0.9"/>
+      <rect x="-15.2" y="16.8" width="14.4" height="14.4" rx="1.2" fill="#0D6E6E" fill-opacity="0.12" stroke="#0D6E6E" stroke-opacity="0.4" stroke-width="0.8"/>
+      <!-- Wafer flat notch hint -->
+      <line x1="-18" y1="73.5" x2="18" y2="73.5" stroke="#1C1917" stroke-opacity="0.25" stroke-width="2"/>
+    </g>
+
+    <!-- Optical focus crosshairs & ShotMark target -->
+    <circle cx="0" cy="0" r="36" fill="none" stroke="#0D6E6E" stroke-opacity="0.38" stroke-width="0.9"/>
+    <circle cx="0" cy="0" r="14" fill="none" stroke="#B45309" stroke-opacity="0.6" stroke-width="1"/>
+    <line x1="-54" y1="0" x2="-19" y2="0" stroke="#0D6E6E" stroke-opacity="0.45" stroke-width="0.9"/>
+    <line x1="19" y1="0" x2="54" y2="0" stroke="#0D6E6E" stroke-opacity="0.45" stroke-width="0.9"/>
+    <line x1="0" y1="-54" x2="0" y2="-19" stroke="#0D6E6E" stroke-opacity="0.45" stroke-width="0.9"/>
+    <line x1="0" y1="19" x2="0" y2="54" stroke="#0D6E6E" stroke-opacity="0.45" stroke-width="0.9"/>
+    <circle cx="0" cy="0" r="2.6" fill="#B45309"/>
+
+    <!-- Perimeter Callout Nodes (strictly spaced, zero overlap) -->
+    <!-- Top-Left: API · UI -->
+    <g transform="translate(-180, -76)">
+      <line x1="78" y1="0" x2="108" y2="18" stroke="#0D6E6E" stroke-opacity="0.34" stroke-width="0.9"/>
+      <rect x="0" y="-12" width="78" height="24" rx="12" fill="#FCFBF8" stroke="#1C1917" stroke-opacity="0.14" stroke-width="0.9"/>
+      <circle cx="14" cy="0" r="3" fill="#0D6E6E"/>
+      <text x="23" y="4" fill="#18181B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600">API · UI</text>
+    </g>
+
+    <!-- Top-Right: LLM Eval -->
+    <g transform="translate(94, -76)">
+      <line x1="0" y1="0" x2="-24" y2="18" stroke="#B45309" stroke-opacity="0.38" stroke-width="0.9"/>
+      <rect x="0" y="-12" width="84" height="24" rx="12" fill="#FCFBF8" stroke="#1C1917" stroke-opacity="0.14" stroke-width="0.9"/>
+      <circle cx="14" cy="0" r="3" fill="#B45309"/>
+      <text x="23" y="4" fill="#18181B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600">LLM Eval</text>
+    </g>
+
+    <!-- Bottom-Left: AOI / Semi -->
+    <g transform="translate(-188, 66)">
+      <line x1="94" y1="0" x2="114" y2="-16" stroke="#047857" stroke-opacity="0.34" stroke-width="0.9"/>
+      <rect x="0" y="-12" width="94" height="24" rx="12" fill="#FCFBF8" stroke="#1C1917" stroke-opacity="0.14" stroke-width="0.9"/>
+      <circle cx="14" cy="0" r="3" fill="#047857"/>
+      <text x="23" y="4" fill="#18181B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600">AOI / Semi</text>
+    </g>
+
+    <!-- Bottom-Right: Reliability -->
+    <g transform="translate(88, 66)">
+      <line x1="0" y1="0" x2="-20" y2="-16" stroke="#0D6E6E" stroke-opacity="0.34" stroke-width="0.9"/>
+      <rect x="0" y="-12" width="98" height="24" rx="12" fill="#FCFBF8" stroke="#1C1917" stroke-opacity="0.14" stroke-width="0.9"/>
+      <circle cx="14" cy="0" r="3" fill="#0D6E6E"/>
+      <text x="23" y="4" fill="#18181B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600">Reliability</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 216" width="900" height="216" role="img" aria-label="Technical Stack Architecture">
+  <g font-family="'Plus Jakarta Sans', 'Noto Sans SC', 'Noto Sans CJK SC', system-ui, sans-serif">
+    <!-- Left Panel: Hands-on Stack -->
+    <rect x="0.5" y="1.5" width="466" height="213" rx="12" fill="#151A21" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
+    <text x="24" y="30" fill="#34D399" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" font-weight="600" letter-spacing="1.4">HANDS-ON STACK · 项目实践</text>
+    <circle cx="441" cy="26" r="3.5" fill="#34D399"/>
+    <line x1="24" y1="43" x2="442" y2="43" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
+
+    <!-- Group 1: Languages & Data -->
+    <text x="24" y="74" fill="#8B949E" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" letter-spacing="0.4">LANGUAGES &amp; DATA</text>
+    <g transform="translate(158, 56)" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" font-weight="500">
+      <rect x="0" y="0" width="76" height="28" rx="6" fill="#1F2630" stroke="#FFFFFF" stroke-opacity="0.10"/>
+      <text x="38" y="18" text-anchor="middle" fill="#F4F4F5">Python</text>
+      <rect x="86" y="0" width="60" height="28" rx="6" fill="#1F2630" stroke="#FFFFFF" stroke-opacity="0.10"/>
+      <text x="116" y="18" text-anchor="middle" fill="#F4F4F5">SQL</text>
+      <rect x="156" y="0" width="56" height="28" rx="6" fill="#1F2630" stroke="#FFFFFF" stroke-opacity="0.10"/>
+      <text x="184" y="18" text-anchor="middle" fill="#F4F4F5">Git</text>
+    </g>
+
+    <line x1="24" y1="98" x2="442" y2="98" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+
+    <!-- Group 2: Automation -->
+    <text x="24" y="130" fill="#8B949E" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" letter-spacing="0.4">AUTOMATION</text>
+    <g transform="translate(158, 112)" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.2" font-weight="500">
+      <rect x="0" y="0" width="68" height="28" rx="6" fill="#112A2A" stroke="#2DD4BF" stroke-opacity="0.30"/>
+      <text x="34" y="18" text-anchor="middle" fill="#2DD4BF">Pytest</text>
+      <rect x="76" y="0" width="88" height="28" rx="6" fill="#112A2A" stroke="#2DD4BF" stroke-opacity="0.30"/>
+      <text x="120" y="18" text-anchor="middle" fill="#2DD4BF">Playwright</text>
+      <rect x="172" y="0" width="76" height="28" rx="6" fill="#1F2630" stroke="#FFFFFF" stroke-opacity="0.10"/>
+      <text x="210" y="18" text-anchor="middle" fill="#F4F4F5">Selenium</text>
+    </g>
+    <g transform="translate(158, 146)" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.2" font-weight="500">
+      <rect x="0" y="0" width="68" height="25" rx="6" fill="#1F2630" stroke="#FFFFFF" stroke-opacity="0.10"/>
+      <text x="34" y="16.5" text-anchor="middle" fill="#F4F4F5">Appium</text>
+      <rect x="76" y="0" width="88" height="25" rx="6" fill="#2A2112" stroke="#F59E0B" stroke-opacity="0.32"/>
+      <text x="120" y="16.5" text-anchor="middle" fill="#FBBF24">ChatBI</text>
+      <rect x="172" y="0" width="96" height="25" rx="6" fill="#2A2112" stroke="#F59E0B" stroke-opacity="0.32"/>
+      <text x="220" y="16.5" text-anchor="middle" fill="#FBBF24">Text-to-SQL</text>
+    </g>
+
+    <line x1="24" y1="181" x2="442" y2="181" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+
+    <!-- Group 3: API & Perf -->
+    <text x="24" y="200" fill="#8B949E" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" letter-spacing="0.4">API &amp; PERF</text>
+    <g transform="translate(158, 187)" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.8" font-weight="500">
+      <text x="0" y="13" fill="#E4E4E7">Postman</text>
+      <text x="64" y="13" fill="#52525B">·</text>
+      <text x="79" y="13" fill="#E4E4E7">JMeter</text>
+      <text x="135" y="13" fill="#52525B">·</text>
+      <text x="150" y="13" fill="#E4E4E7">CI / CD</text>
+    </g>
+
+    <!-- Right Panel: Actively Deepening -->
+    <rect x="484.5" y="1.5" width="415" height="213" rx="12" fill="#151A21" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
+    <text x="508" y="30" fill="#2DD4BF" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" font-weight="600" letter-spacing="1.4">DEEPENING TRACKS · 系统深化</text>
+    <line x1="508" y1="43" x2="876" y2="43" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
+
+    <g transform="translate(508, 69)">
+      <text x="0" y="0" fill="#2DD4BF" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" font-weight="600">01</text>
+      <text x="26" y="0" fill="#F4F4F5" font-size="13" font-weight="700">Python Engineering</text>
+      <text x="26" y="16" fill="#A1A1AA" font-size="11">模块拆分、异常处理、结构化日志与类型提示</text>
+    </g>
+    <line x1="508" y1="95" x2="876" y2="95" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+
+    <g transform="translate(508, 114)">
+      <text x="0" y="0" fill="#2DD4BF" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" font-weight="600">02</text>
+      <text x="26" y="0" fill="#F4F4F5" font-size="13" font-weight="700">Automation Reliability</text>
+      <text x="26" y="16" fill="#A1A1AA" font-size="11">显式等待、幂等隔离、安全重试与失败根因诊断</text>
+    </g>
+    <line x1="508" y1="140" x2="876" y2="140" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+
+    <g transform="translate(508, 159)">
+      <text x="0" y="0" fill="#F59E0B" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" font-weight="600">03</text>
+      <text x="26" y="0" fill="#F4F4F5" font-size="13" font-weight="700">AI / Agent Evaluation</text>
+      <text x="26" y="16" fill="#A1A1AA" font-size="11">评测任务集、轨迹分析、工具调用与回归集建设</text>
+    </g>
+    <line x1="508" y1="184" x2="876" y2="184" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+
+    <g transform="translate(508, 202)">
+      <text x="0" y="0" fill="#34D399" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" font-weight="600">04</text>
+      <text x="26" y="0" fill="#F4F4F5" font-size="12.5" font-weight="700">EFEM · EAP · SEMI · PLC</text>
+      <text x="220" y="0" fill="#A1A1AA" font-size="11">状态机与通信异常定位</text>
+    </g>
+  </g>
+</svg>
